@@ -1,0 +1,41 @@
+# Node
+node_modules/
+project/node_modules/
+project/dist/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.python-version
+
+# Virtual envs
+venv/
+**/venv/
+.bvenv/
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build/output
+/dist/
+*.cache
+.cache/
+
+# Vite/TS
+.project/.vite/
+.vite/
+
+# Misc
+*.swp
+*.swo
+
+# Ignore local Flask venv path explicitly
+bnp_hackathon-main (Copy)/bnp_hackathon-main/Flask BNP/venv/
+
